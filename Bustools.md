@@ -1,10 +1,10 @@
-#### Correct
+### Correct
 BUS files can be barcode error corrected with regards to a technology specific whitelist of barcodes. The ```correct``` command will correct all barcodes that are at Hamming distance 1 (i.e. one substitution) away from a single barcode in the whitelist.
 
 * ```-o``` ```--output```          File for corrected bus output
 * ```-w``` ```--whitelist```       File of whitelisted barcodes to correct to
 
-#### Sorting 
+### Sorting 
 Raw BUS output from ```kallisto bus```pseudoalignment may be unsorted. To accelerate downstream processing BUS files can be sorted using ```bustools sort```.
 
 This will create a new BUS file where the BUS records are sorted by barcode first, UMI second, and equivalence class third.
@@ -14,7 +14,7 @@ This will create a new BUS file where the BUS records are sorted by barcode firs
 * ```-T``` ```--temp```            Location and prefix for temporary files 
 * ```-o``` ```--output```          File for sorted output
 
-#### Count 
+### Count 
 BUS files can be converted into a barcode-feature matrix, where the feature can be TCCs (Transcript Compatibility Counts) or genes. The output is in a standard [Matrix Market Exchange format](https://math.nist.gov/MatrixMarket/formats.html#MMformat).
 
 * ```-o``` ```--output```          File for corrected bus output
@@ -72,5 +72,5 @@ process bustools_count{
 	"""
 }
 ```
-#### Output:
+### Output:
 Under ```Analysis_output/counts/bus_output_genecount/```, Bustools will output the matrices in ```.mtx``` format, and gene names in a file ending as ```.genes.txt``` and barcodes in a file ending with ```.barcodes.txt.``` These can then be loaded into python or R for further analysis.
