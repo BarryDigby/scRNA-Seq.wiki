@@ -84,7 +84,7 @@ process kallisto{
  [ 5k_pbmc_protein_v3_gex_S2_L001_R1_001_fastqc.zip
 , 5k_pbmc_protein_v3_gex_S2_L001_R2_001_fastqc.zip]
 
-* ... the only way to achieve this is to merge R1 and R2 to achieve a [ R1, R2 ] list structure. Then we will combine all of the reads (in the above structure) and flatten the channel. Instead of [R1, R2], [R1, R2], [R1, R2], which would run a ```kallisto bus``` analysis on each fastq pair, we make the input "long" so every fastq file is provided for 1 analysis. **(demonstrate on board for class)**. 
+* ... the only way to achieve this is to merge R1 and R2 to achieve a [ R1, R2 ] list structure. Then we will combine all of the reads (in the above structure) and flatten the channel. Instead of [R1, R2], [R1, R2], [R1, R2], which would run a ```kallisto bus``` analysis on each fastq pair, we make the input "long" so every fastq file is provided for 1 analysis. **(demonstrate on board if unclear)**. 
 
 [R1, R2]
 
