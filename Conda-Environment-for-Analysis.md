@@ -22,3 +22,6 @@ conda env create -f sc-tutorial.yml
 conda activate scRNA
 ```
 You are now in the scRNA environment we created. To exit the environment, type ```conda deactivate```. Remember to activate this environment before attempting to conduct the scRNA analysis!
+
+#### Jupyter notebook
+This page is a handy reminder of the most used keyboard shortcuts for ```jupyter notebook``` http://maxmelnick.com/2016/04/19/python-beginner-tips-and-tricks.html
