@@ -31,7 +31,38 @@ R
 
 > BiocManager::install("scran")
 ```
-You will be asked to choose your mirror for BiocManager, select Ireland (unless you are running some shady stuff and have a different vpn... ). To exit the environment, type ```conda deactivate```. Remember to activate this environment before attempting to conduct the scRNA analysis!
+You will be asked to choose your mirror for BiocManager, select Ireland. In my own experience, the installation took ~15 minutes and hung when solving the environment. The output in the terminal looked as follows, however `ctrl + c` returned to R. **Make sure it gets to this step i.e DONE (scran)** :
+``` bash
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (scran)
+
+The downloaded source packages are in
+	‘/tmp/Rtmptuviio/downloaded_packages’
+Updating HTML index of packages in '.Library'
+Making 'packages.html' ... done
+Old packages: 'broom', 'callr', 'dplyr', 'hexbin', 'jsonlite', 'pkgmaker',
+  'prettyunits', 'repr', 'rlang', 'rngtools', 'tidyr', 'tidyselect', 'vctrs',
+  'yaml'
+```
+
+You can type `ctrl + c` at this step. Now load the library:
+```R
+> library(scran)
+```
+
+All good :) 
+
+To exit the environment, type ```conda deactivate```. Remember to activate this environment before attempting to conduct the scRNA analysis!
 
 #### Jupyter notebook
 This page is a handy reminder of the most used keyboard shortcuts for ```jupyter notebook``` http://maxmelnick.com/2016/04/19/python-beginner-tips-and-tricks.html
