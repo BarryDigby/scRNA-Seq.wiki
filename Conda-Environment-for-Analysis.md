@@ -1,4 +1,4 @@
-This page offers a tutorial on how to construct a ```conda environment``` which hosts a comprehensive toolkit to perform scRNA analysis in python. 
+This page offers a tutorial on how to construct a ```conda environment``` which hosts a comprehensive toolkit to perform scRNA analysis in python. _This environment is not to be confused with the singularity container used to process the `fastq` reads on lugh._
 
 Firstly, if you have not installed anaconda on your local machine, do so via the following link: https://www.anaconda.com/distribution/
 
