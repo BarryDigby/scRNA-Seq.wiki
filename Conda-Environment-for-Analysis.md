@@ -21,48 +21,7 @@ Now we will create a ```conda environment``` to install all of the necessary too
 conda env create -f sc-tutorial.yml
 conda activate scRNA
 ```
-You are now in the scRNA environment we created. We will need to install one R package manually whilst in the environment. First, invoke R within the container:
-```bash
-R
-```
-```R
-> if (!requireNamespace("BiocManager", quietly = TRUE))
-    install.packages("BiocManager")
-
-> BiocManager::install("scran")
-```
-You will be asked to choose your mirror for BiocManager, select Ireland. In my own experience, the installation took ~15 minutes and hung when solving the environment. The output in the terminal looked as follows, however `ctrl + c` returned to R. **Make sure it gets to this step i.e DONE (scran)** :
-``` bash
-** R
-** inst
-** byte-compile and prepare package for lazy loading
-** help
-*** installing help indices
-** building package indices
-** installing vignettes
-** testing if installed package can be loaded from temporary location
-** checking absolute paths in shared objects and dynamic libraries
-** testing if installed package can be loaded from final location
-** testing if installed package keeps a record of temporary installation path
-* DONE (scran)
-
-The downloaded source packages are in
-	‘/tmp/Rtmptuviio/downloaded_packages’
-Updating HTML index of packages in '.Library'
-Making 'packages.html' ... done
-Old packages: 'broom', 'callr', 'dplyr', 'hexbin', 'jsonlite', 'pkgmaker',
-  'prettyunits', 'repr', 'rlang', 'rngtools', 'tidyr', 'tidyselect', 'vctrs',
-  'yaml'
-```
-
-You can type `ctrl + c` at this step. Now load the library:
-```R
-> library(scran)
-```
-
-All good :) 
-
-To exit the environment, type ```conda deactivate```. Remember to activate this environment before attempting to conduct the scRNA analysis!
+You are now in the scRNA environment we created. To invoke a jupyter notebook, type `jupyter notebook`. To exit the environment, type ```conda deactivate```. Remember to activate this environment before attempting to conduct the scRNA analysis!
 
 #### Jupyter notebook
 This page is a handy reminder of the most used keyboard shortcuts for ```jupyter notebook``` http://maxmelnick.com/2016/04/19/python-beginner-tips-and-tricks.html
