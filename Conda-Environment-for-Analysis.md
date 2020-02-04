@@ -21,7 +21,16 @@ Now we will create a ```conda environment``` to install all of the necessary too
 conda env create -f sc-tutorial.yml
 conda activate scRNA
 ```
-You are now in the scRNA environment we created. To exit the environment, type ```conda deactivate```. Remember to activate this environment before attempting to conduct the scRNA analysis!
+You are now in the scRNA environment we created. We will need to install one R package manually whilst in the environment. First, invoke R within the container:
+```bash
+R
+
+if (!requireNamespace("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+
+BiocManager::install("scran")
+```
+You will be asked to choose your mirror for BiocManager, select Ireland (unless you are running some shady stuff and have a different vpn... ). To exit the environment, type ```conda deactivate```. Remember to activate this environment before attempting to conduct the scRNA analysis!
 
 #### Jupyter notebook
 This page is a handy reminder of the most used keyboard shortcuts for ```jupyter notebook``` http://maxmelnick.com/2016/04/19/python-beginner-tips-and-tricks.html
