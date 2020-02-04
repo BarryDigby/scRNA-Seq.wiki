@@ -24,11 +24,12 @@ conda activate scRNA
 You are now in the scRNA environment we created. We will need to install one R package manually whilst in the environment. First, invoke R within the container:
 ```bash
 R
-
-if (!requireNamespace("BiocManager", quietly = TRUE))
+```
+```R
+> if (!requireNamespace("BiocManager", quietly = TRUE))
     install.packages("BiocManager")
 
-BiocManager::install("scran")
+> BiocManager::install("scran")
 ```
 You will be asked to choose your mirror for BiocManager, select Ireland (unless you are running some shady stuff and have a different vpn... ). To exit the environment, type ```conda deactivate```. Remember to activate this environment before attempting to conduct the scRNA analysis!
 
